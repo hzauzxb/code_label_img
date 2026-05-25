@@ -18,8 +18,7 @@ dependencies = [
     "opencv-python>=4.10.0",
     "PyYAML>=6.0",
     "pyclipper==1.4.0",
-    "shapely==2.1.2",
-    setuptools
+    "shapely==2.1.2"
 ]
 
 [project.optional-dependencies]
