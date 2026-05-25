@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code_label_img"
+version = "0.1.0"
+description = "基于大模型coding能力的富文本图片标注多Agent系统"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+dependencies = [
+    "openai>=2.0.0",
+    "Pillow>=12.0",
+    "tqdm>=4.60.0",
+    "numpy>=2.0",
+    "opencv-python>=4.10.0",
+    "PyYAML>=6.0",
+    "pyclipper==1.4.0",
+    "shapely==2.1.2",
+    setuptools
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[project.scripts]
+code-label-img = "code_label_img.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["code_label_img*"]
